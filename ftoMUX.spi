@@ -1,0 +1,51 @@
+*** SPICE deck for cell ftoMUX{lay} from library ftoMUX
+*** Created on Sun Dec 29, 2024 15:05:25
+*** Last revised on Wed Jan 01, 2025 21:20:27
+*** Written on Wed Jan 01, 2025 21:39:23 by Electric VLSI Design System, version 9.07
+*** Layout tech: mocmos, foundry MOSIS
+*** UC SPICE *** , MIN_RESIST 4.0, MIN_CAPAC 0.1FF
+
+*** TOP LEVEL CELL: ftoMUX{lay}
+Mnmos@23 gnd S0 net@1 gnd NMOS L=0.36U W=0.9U AS=1.58P AD=5.566P PS=5.04U PD=14.169U
+Mnmos@24 gnd S1 net@6 gnd NMOS L=0.36U W=0.9U AS=1.58P AD=5.566P PS=5.04U PD=14.169U
+Mnmos@37 gnd net@47 Y gnd NMOS L=0.36U W=0.9U AS=1.58P AD=5.566P PS=5.04U PD=14.169U
+Mnmos@38 gnd net@6 net@367 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=5.566P PS=2.34U PD=14.169U
+Mnmos@39 net@367 net@1 net@369 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=0.648P PS=2.34U PD=2.34U
+Mnmos@40 net@369 D0 net@47 gnd NMOS L=0.36U W=0.9U AS=1.109P AD=0.648P PS=3.214U PD=2.34U
+Mnmos@41 net@47 D1 net@372 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=1.109P PS=2.34U PD=3.214U
+Mnmos@42 net@372 S0 net@374 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=0.648P PS=2.34U PD=2.34U
+Mnmos@43 net@374 net@6 gnd gnd NMOS L=0.36U W=0.9U AS=5.566P AD=0.648P PS=14.169U PD=2.34U
+Mnmos@44 gnd S1 net@386 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=5.566P PS=2.34U PD=14.169U
+Mnmos@45 net@386 net@1 net@377 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=0.648P PS=2.34U PD=2.34U
+Mnmos@46 net@377 D2 net@47 gnd NMOS L=0.36U W=0.9U AS=1.109P AD=0.648P PS=3.214U PD=2.34U
+Mnmos@47 net@47 D3 net@380 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=1.109P PS=2.34U PD=3.214U
+Mnmos@48 net@380 S0 net@382 gnd NMOS L=0.36U W=0.9U AS=0.648P AD=0.648P PS=2.34U PD=2.34U
+Mnmos@49 net@382 S1 gnd gnd NMOS L=0.36U W=0.9U AS=5.566P AD=0.648P PS=14.169U PD=2.34U
+Mpmos@22 vdd S0 net@1 vdd PMOS L=0.36U W=1.8U AS=1.58P AD=7.314P PS=5.04U PD=17.46U
+Mpmos@23 vdd S1 net@6 vdd PMOS L=0.36U W=1.8U AS=1.58P AD=7.314P PS=5.04U PD=17.46U
+Mpmos@24 vdd net@6 net@11 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=7.314P PS=3.42U PD=17.46U
+Mpmos@25 net@11 net@1 vdd vdd PMOS L=0.36U W=1.98U AS=7.314P AD=1.426P PS=17.46U PD=3.42U
+Mpmos@26 vdd D0 net@11 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=7.314P PS=3.42U PD=17.46U
+Mpmos@27 net@11 D1 net@24 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=1.426P PS=3.42U PD=3.42U
+Mpmos@28 net@24 S0 net@11 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=1.426P PS=3.42U PD=3.42U
+Mpmos@29 net@11 net@6 net@24 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=1.426P PS=3.42U PD=3.42U
+Mpmos@30 net@24 S1 net@34 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=1.426P PS=3.42U PD=3.42U
+Mpmos@31 net@34 net@1 net@24 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=1.426P PS=3.42U PD=3.42U
+Mpmos@32 net@24 D2 net@34 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=1.426P PS=3.42U PD=3.42U
+Mpmos@33 net@34 D3 net@47 vdd PMOS L=0.36U W=1.98U AS=1.109P AD=1.426P PS=3.214U PD=3.42U
+Mpmos@34 net@47 S0 net@34 vdd PMOS L=0.36U W=1.98U AS=1.426P AD=1.109P PS=3.42U PD=3.214U
+Mpmos@35 net@34 S1 net@47 vdd PMOS L=0.36U W=1.98U AS=1.109P AD=1.426P PS=3.214U PD=3.42U
+Mpmos@36 vdd net@47 Y vdd PMOS L=0.36U W=1.8U AS=1.58P AD=7.314P PS=5.04U PD=17.46U
+
+* Spice Code nodes in cell cell 'ftoMUX{lay}'
+vdd vdd 0 DC 5
+VD0 D0 0 DC pulse 0V 5V 20ns 5ns 5ns 20ns 50ns
+VD1 D1 0 DC pulse 0V 5V 45ns 5ns 5ns 45ns 100ns
+VD2 D2 0 DC pulse 0V 5V 95ns 5ns 5ns 95ns 200ns
+VD3 D3 0 DC pulse 0V 5V 195ns 5ns 5ns 195ns 400ns
+VS0 S0 0 DC pulse 0V 5V 395ns 5ns 5ns 395ns 800ns
+VS1 S1 0 DC pulse 0V 5V 795ns 5ns 5ns 795ns 1600ns
+cload y 0 60fF
+.tran 0s 1600ns
+.include C:\java\Softwares-VLSI\VLSI\Electric Binary\Electric Binary\C5_modles.txt
+.END
